@@ -23,7 +23,7 @@ const Home = () =>{
         </header>
 
         <section class="hero">
-            <h1>Rejoins l’avenir avec la smart nation</h1>
+            <h1>Rejoins l’avenir avec <span>smart nation</span></h1>
             <p>Une communauté dynamique qui connecte développeurs, designers, ingénieurs et passionnés autour d’idées ambitieuses et de projets innovants.</p>
             <a href="about.html" class="cta-btn">Découvrir notre univers</a>
         </section>
